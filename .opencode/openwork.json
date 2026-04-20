@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "workspace": {
+    "name": "DiditKyc",
+    "createdAt": 1776070168702,
+    "preset": "starter"
+  },
+  "authorizedRoots": [
+    "C:\\Projects\\DiditKyc"
+  ],
+  "messaging": {
+    "enabled": false
+  }
+}
